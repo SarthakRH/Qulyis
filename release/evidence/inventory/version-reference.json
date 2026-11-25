@@ -1,0 +1,90 @@
+{
+  "package_manager_cases": [
+    {
+      "name": "deb-0",
+      "lhs": "1.0-1",
+      "rhs": "0:1.0-1",
+      "reference_order": 0,
+      "collector_order": -1
+    },
+    {
+      "name": "deb-1",
+      "lhs": "1:1.0-1",
+      "rhs": "2.0-1",
+      "reference_order": 1,
+      "collector_order": 1
+    },
+    {
+      "name": "deb-2",
+      "lhs": "1.0~rc1-1",
+      "rhs": "1.0-1",
+      "reference_order": -1,
+      "collector_order": -1
+    },
+    {
+      "name": "deb-3",
+      "lhs": "1.0-1~bpo1",
+      "rhs": "1.0-1",
+      "reference_order": -1,
+      "collector_order": 1
+    },
+    {
+      "name": "deb-4",
+      "lhs": "1.0-1+b2",
+      "rhs": "1.0-1+b10",
+      "reference_order": -1,
+      "collector_order": -1
+    },
+    {
+      "name": "deb-5",
+      "lhs": "1.0-00",
+      "rhs": "1.0-0",
+      "reference_order": 0,
+      "collector_order": 1
+    },
+    {
+      "name": "rpm-0",
+      "lhs": "1.0-1",
+      "rhs": "0:1.0-1",
+      "reference_order": 0,
+      "collector_order": -1
+    },
+    {
+      "name": "rpm-1",
+      "lhs": "1:1.0-1",
+      "rhs": "2.0-1",
+      "reference_order": 1,
+      "collector_order": 1
+    },
+    {
+      "name": "rpm-2",
+      "lhs": "1.0~rc1-1",
+      "rhs": "1.0-1",
+      "reference_order": -1,
+      "collector_order": -1
+    },
+    {
+      "name": "rpm-3",
+      "lhs": "1.0^git1-1",
+      "rhs": "1.0-1",
+      "reference_order": 1,
+      "collector_order": 1
+    },
+    {
+      "name": "rpm-4",
+      "lhs": "1.0^git1-1",
+      "rhs": "1.0.1-1",
+      "reference_order": -1,
+      "collector_order": -1
+    },
+    {
+      "name": "rpm-5",
+      "lhs": "1.0-05.el9",
+      "rhs": "1.0-5.el9",
+      "reference_order": 0,
+      "collector_order": 1
+    }
+  ],
+  "collector_agreement": 7,
+  "curated_agreement": 12
+}

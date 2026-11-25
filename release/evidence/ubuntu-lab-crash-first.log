@@ -1,0 +1,11 @@
+
+This GDB supports auto-downloading debuginfo from the following URLs:
+  <https://debuginfod.ubuntu.com>
+Enable debuginfod for this session? (y or [n]) [answered N; input not from terminal]
+Debuginfod has been disabled.
+To make this setting permanent, add 'set debuginfod enabled off' to .gdbinit.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+{"component":"service","event":"command_failed","level":"error","reason":"configuration invalid: file: could not open","timestamp":"2026-11-24T23:59:26Z"}
+[Inferior 1 (process 454) exited with code 01]
+No stack.

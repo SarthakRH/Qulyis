@@ -1,0 +1,1122 @@
+{
+  "baseline": {
+    "findings": [],
+    "status": "key_unavailable"
+  },
+  "complete": true,
+  "config_generation": 1,
+  "counters": {
+    "bytes_hashed": 25,
+    "cache_evictions": 0,
+    "cache_hits": 0,
+    "cache_misses": 1,
+    "deduplicated_paths": 0,
+    "entries_seen": 1,
+    "full_rehash": false,
+    "queue_peak": 1,
+    "queue_producer_waits": 0
+  },
+  "coverage": {
+    "files": {
+      "fixture": {
+        "errors": {},
+        "files": 1,
+        "skipped_nonregular": 0,
+        "status": "complete"
+      }
+    },
+    "inventory": {
+      "advisories": {
+        "matched_candidates": 56,
+        "reported_count": 56,
+        "status": "complete",
+        "truncated": false
+      },
+      "os": {
+        "status": "complete"
+      },
+      "packages": {
+        "status": "complete"
+      },
+      "ports": {
+        "reason": "package_fixture_only",
+        "status": "not_configured"
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "sentinel.txt",
+      "root_id": "fixture",
+      "sha256": "aa21a4a9c27510c3eb9cf90d9cf7aa7aed4e364b7ecdcfa1fabed0f7cd5d5cbc"
+    }
+  ],
+  "findings": {
+    "advisories": [
+      {
+        "advisory_id": "CVE-2024-4741",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Critical"
+      },
+      {
+        "advisory_id": "CVE-2024-5535",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Critical"
+      },
+      {
+        "advisory_id": "CVE-2025-15467",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Critical"
+      },
+      {
+        "advisory_id": "CVE-2025-9230",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Critical"
+      },
+      {
+        "advisory_id": "CVE-2026-31789",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Critical"
+      },
+      {
+        "advisory_id": "CVE-2026-34182",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Critical"
+      },
+      {
+        "advisory_id": "CVE-2026-75803",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Critical"
+      },
+      {
+        "advisory_id": "CVE-2024-6119",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2024-9143",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2025-69419",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2025-69420",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2025-69421",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-107493",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-107494",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-107496",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-121482",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-28387",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-28388",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-28389",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-28390",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-31790",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-34180",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-45445",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-45447",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-54874",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-63072",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-63076",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-7383",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-84782",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-84786",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-9076",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2023-5678",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2023-6129",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2023-6237",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2024-0727",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2024-13176",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2024-2511",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2024-4603",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2025-68160",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2025-69418",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2025-9232",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-121481",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-22795",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-22796",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-35189",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-42766",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-42767",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-45446",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-63074",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-75805",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-75806",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-95690",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-42770",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2026-54872",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2026-77696",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2025-27587",
+        "advisory_namespace": "debian:distro:debian:12",
+        "installed_version": "3.0.11-1~deb12u2",
+        "package": {
+          "architecture": "amd64",
+          "distro": "debian",
+          "distro_release": "12",
+          "ecosystem": "deb",
+          "installed_version": "3.0.11-1~deb12u2",
+          "name": "libssl3",
+          "source": "openssl",
+          "source_version": "",
+          "version": "3.0.11-1~deb12u2"
+        },
+        "scanner_source": "grype",
+        "severity": "Negligible"
+      }
+    ],
+    "files": []
+  },
+  "finished_at": "2026-11-25T00:12:37Z",
+  "instance_id": "5bc897391b1edb35fd3088f7aea03c55",
+  "interrupted": false,
+  "inventory": {
+    "os": {
+      "id": "debian",
+      "version_id": "12"
+    },
+    "packages": [
+      {
+        "architecture": "amd64",
+        "distro": "debian",
+        "distro_release": "12",
+        "ecosystem": "deb",
+        "installed_version": "3.0.11-1~deb12u2",
+        "name": "libssl3",
+        "source": "openssl",
+        "source_version": "",
+        "version": "3.0.11-1~deb12u2"
+      }
+    ],
+    "ports": []
+  },
+  "provenance": {
+    "collector": {
+      "sha256": "a4f007bd5017be4cbe792694f2af830e03a4eda3c715ba6d58f9ac4deded9045",
+      "source": "fixture"
+    },
+    "feed": {
+      "age_seconds": 64229,
+      "archive_sha256": "fdf0cdec0b112f6769c3fd38cd5f992a3bb6162a4ab2fe30d639d14ae41ea8a9",
+      "built": "2026-11-24T06:22:05Z",
+      "db_schema": "v6.1.10",
+      "generation": "gen-RyUVdu",
+      "selection": "current"
+    },
+    "scanner": {
+      "authoritative": true,
+      "sbom_schema": "16.1.13",
+      "source": "grype",
+      "version": "0.122.1"
+    }
+  },
+  "resources": {
+    "core_bytes_soft": 0,
+    "effective_uid": 1000,
+    "open_files_hard": 1048576,
+    "open_files_soft": 1024,
+    "peak_rss_bytes": 21901312,
+    "rss_bytes": 16863232
+  },
+  "scan_id": "10e51843356d8f423b973f29de631a5fd760aee2f9c664e2b4e178128b72b9db",
+  "schema_version": 1,
+  "sequence": "9",
+  "started_at": "2026-11-25T00:12:32Z"
+}

@@ -1,0 +1,41 @@
+[1/12] Building CXX object CMakeFiles/waymark_core.dir/src/version.cpp.o
+[2/12] Building CXX object CMakeFiles/waymark_runtime.dir/src/platform.cpp.o
+[3/12] Building CXX object CMakeFiles/waymark_runtime.dir/src/inventory.cpp.o
+/mnt/d/Qulyis/src/inventory.cpp:486:6: warning: ‘void waymark::{anonymous}::match_curated(const waymark::Config&, const waymark::Json&, Findings&, waymark::InventoryResult&, const std::atomic_bool&)’ defined but not used [-Wunused-function]
+  486 | void match_curated(const Config& config, const Json& packages, Findings& findings,
+      |      ^~~~~~~~~~~~~
+/mnt/d/Qulyis/src/inventory.cpp:362:6: warning: ‘waymark::Json waymark::{anonymous}::collect_packages(const waymark::Config&, const waymark::Json&, std::string_view, const std::atomic_bool&)’ defined but not used [-Wunused-function]
+  362 | Json collect_packages(const Config& config, const Json& os, std::string_view ecosystem,
+      |      ^~~~~~~~~~~~~~~~
+/mnt/d/Qulyis/src/inventory.cpp:253:6: warning: ‘void waymark::{anonymous}::populate_release(waymark::Json&, const std::atomic_bool&)’ defined but not used [-Wunused-function]
+  253 | void populate_release(Json& os, const std::atomic_bool& stop) {
+      |      ^~~~~~~~~~~~~~~~
+/mnt/d/Qulyis/src/inventory.cpp:233:13: warning: ‘std::string waymark::{anonymous}::native_ecosystem(const waymark::Json&)’ defined but not used [-Wunused-function]
+  233 | std::string native_ecosystem(const Json& os) {
+      |             ^~~~~~~~~~~~~~~~
+/mnt/d/Qulyis/src/inventory.cpp:204:26: warning: ‘std::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > > waymark::{anonymous}::scanner_environment(const waymark::Config&, const std::filesystem::__cxx11::path&)’ defined but not used [-Wunused-function]
+  204 | std::vector<std::string> scanner_environment(const Config& config, const fs::path& cache) {
+      |                          ^~~~~~~~~~~~~~~~~~~
+/mnt/d/Qulyis/src/inventory.cpp:177:6: warning: ‘waymark::Json waymark::{anonymous}::status(std::string_view, std::string_view)’ defined but not used [-Wunused-function]
+  177 | Json status(std::string_view name, std::string_view reason = {}) {
+      |      ^~~~~~
+/mnt/d/Qulyis/src/inventory.cpp:147:6: warning: ‘void waymark::{anonymous}::write_private(const std::filesystem::__cxx11::path&, std::string_view, bool)’ defined but not used [-Wunused-function]
+  147 | void write_private(const fs::path& path, std::string_view bytes, bool durable = false) {
+      |      ^~~~~~~~~~~~~
+[4/12] Building CXX object CMakeFiles/waymark_core.dir/src/config.cpp.o
+[5/12] Linking CXX static library libwaymark_core.a
+[6/12] Building CXX object CMakeFiles/waymark_runtime.dir/src/integrity.cpp.o
+[7/12] Building CXX object CMakeFiles/unit_tests.dir/tests/unit.cpp.o
+[8/12] Building CXX object CMakeFiles/waymark.dir/src/main.cpp.o
+[9/12] Building CXX object CMakeFiles/waymark_runtime.dir/src/state.cpp.o
+[10/12] Linking CXX static library libwaymark_runtime.a
+[11/12] Linking CXX executable waymark
+FAILED: waymark 
+: && /usr/bin/c++ -O2 -g -DNDEBUG  CMakeFiles/waymark.dir/src/main.cpp.o -o waymark  libwaymark_runtime.a  libwaymark_core.a  /usr/lib/x86_64-linux-gnu/libcrypto.so  /usr/lib/x86_64-linux-gnu/libsqlite3.so  /usr/lib/x86_64-linux-gnu/libcurl.so && :
+/usr/bin/ld: CMakeFiles/waymark.dir/src/main.cpp.o: in function `(anonymous namespace)::scan(waymark::State&, waymark::Config const&, waymark::Integrity&, unsigned int, std::atomic<bool> const&)':
+./build/./src/main.cpp:122:(.text+0x3332): undefined reference to `waymark::inventory_scan(waymark::Config const&, std::atomic<bool> const&)'
+/usr/bin/ld: CMakeFiles/waymark.dir/src/main.cpp.o: in function `(anonymous namespace)::run(int, char**)':
+./build/./src/main.cpp:350:(.text+0x6331): undefined reference to `waymark::update_feed(waymark::Config const&, std::filesystem::__cxx11::path const&, std::basic_string_view<char, std::char_traits<char> >, std::atomic<bool> const&)'
+collect2: error: ld returned 1 exit status
+[12/12] Linking CXX executable unit_tests
+ninja: build stopped: subcommand failed.

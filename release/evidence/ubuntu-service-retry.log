@@ -1,0 +1,21 @@
+T08 Linux transient unit=waymark-service-xfT5ciZn kernel=6.18.58.1-microsoft-standard-WSL2 architecture=x86_64
+fixture binary SHA-256 e5b1fe36b8a40cfd976137a64322b9ecc1787ce0ad64db03a49cf5babc449c90
+verified a complete report and synthetic file digest from the restricted daemon
+Running as unit: waymark-service-xfT5ciZn.service
+uid=65534 gid=65534 account=nobody
+CapEff:	0000000000000000
+NoNewPrivs:	1
+cpu.max=50000 100000 memory.high=201326592 memory.max=268435456 pids.max=64
+nice= 10 io=best-effort: prio 6 nofile=1024 core=0
+watched_mount=ro,nosuid,nodev
+synthetic write open rejected with EROFS
+{"component":"service","config_generation":1,"event":"watch_started","level":"info","timestamp":"2026-11-25T00:02:30Z"}
+{"baseline":{"findings":[],"status":"key_unavailable"},"complete":true,"config_generation":1,"counters":{"bytes_hashed":27,"cache_evictions":0,"cache_hits":0,"cache_misses":1,"deduplicated_paths":0,"entries_seen":1,"full_rehash":false,"queue_peak":1,"queue_producer_waits":0},"coverage":{"files":{"service-fixture":{"errors":{},"files":1,"skipped_nonregular":0,"status":"complete"}},"inventory":{"advisories":{"matched_candidates":0,"reported_count":0,"status":"complete","truncated":false},"os":{"status":"complete"},"packages":{"status":"complete"},"ports":{"reason":"package_fixture_only","status":"not_configured"}}},"files":[{"path":"probe","root_id":"service-fixture","sha256":"49c7abc67375047346c80e7c0b6c20230b69d11188b0eef2e7a0dc40b93cd70c"}],"findings":{"advisories":[],"files":[]},"finished_at":"2026-11-25T00:02:30Z","instance_id":"36d6afe566c68bc4b1320f9037df62e8","interrupted":false,"inventory":{"os":{"id":"ubuntu","version_id":"24.04"},"packages":[],"ports":[]},"provenance":{"collector":{"sha256":"9339764d491398629c7651df254ce0d2454c008bec541635a28ca5db12cf070b","source":"fixture"},"scanner":{"authoritative":false,"sha256":"a2366ed48cdf2186e5f9c50ce1be54d3a897029f00b0ef983d38c69558d1c72e","source":"curated-fixture"}},"resources":{"core_bytes_soft":0,"effective_uid":65534,"open_files_hard":1024,"open_files_soft":1024,"peak_rss_bytes":15138816,"rss_bytes":15429632},"scan_id":"3b8f8237f75cc4e6341c2c1767a3622bb7fc65ecf876b9e028388ab6a562cd19","schema_version":1,"sequence":"1","started_at":"2026-11-25T00:02:30Z"}
+{"component":"service","event":"service_stopped","level":"info","timestamp":"2026-11-25T00:02:30Z"}
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 602ms
+CPU time consumed: 167ms
+Memory peak: 5.9M
+Memory swap peak: 0B
+PASS: T08 Linux transient service limits and read-only watched path

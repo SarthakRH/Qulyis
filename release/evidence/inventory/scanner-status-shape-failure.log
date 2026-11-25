@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/mnt/d/Qulyis/tests/inventory_acceptance.py", line 370, in <module>
+    main()
+  File "/mnt/d/Qulyis/tests/inventory_acceptance.py", line 364, in main
+    test_linux(args, path)
+  File "/mnt/d/Qulyis/tests/inventory_acceptance.py", line 297, in test_linux
+    evidence.append(assert_advisory(args, config, root, packages, root / "catalog", env,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/Qulyis/tests/inventory_acceptance.py", line 135, in assert_advisory
+    assert report["complete"], report["coverage"]
+           ~~~~~~^^^^^^^^^^^^
+AssertionError: {'files': {'fixture': {'errors': {}, 'files': 1, 'skipped_nonregular': 0, 'status': 'complete'}}, 'inventory': {'advisories': {'reason': 'bad_advisory_output', 'status': 'degraded'}, 'os': {'status': 'complete'}, 'packages': {'status': 'complete'}, 'ports': {'reason': 'package_fixture_only', 'status': 'not_configured'}}}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "upstream": {
+    "collector": {
+      "version": "5.24.1",
+      "license": "Apache-2.0 option",
+      "base_url": "https://github.com/osquery/osquery/releases/download/5.24.1/",
+      "assets": {
+        "linux-x86_64": ["osquery-5.24.1_1.linux_x86_64.tar.gz", "31435ee69c43449eba612d0f3df3f2bccfe59805ab9a14fadc550bdc34814f2e"],
+        "linux-aarch64": ["osquery-5.24.1_1.linux_aarch64.tar.gz", "121246c1c0f798dde5218d308f56e112d44f2b81fb28d215ebc5ed932a8c9bed"],
+        "darwin-aarch64": ["osquery-5.24.1_1.macos_arm64.tar.gz", "318c722ac8a968e8bbdce2c325542e61a8bb1448dbaa374e4fe2f4048d357b3d"]
+      }
+    },
+    "scanner": {
+      "version": "0.122.1",
+      "license": "Apache-2.0",
+      "base_url": "https://github.com/anchore/grype/releases/download/v0.122.1/",
+      "assets": {
+        "linux-x86_64": ["grype_0.122.1_linux_amd64.tar.gz", "f1ba7e2917ee1395618de20a98da0aa7c0fb1788927797651047c50502a37538"],
+        "linux-aarch64": ["grype_0.122.1_linux_arm64.tar.gz", "819e5be3d9516432fedb7b6b56df7306c3a16607606dfc05826eefbb00e471da"],
+        "darwin-aarch64": ["grype_0.122.1_darwin_arm64.tar.gz", "8bbb3c01695d1e954875cf9f7403c5d3cdb652caf763867955fad520e3cd6c00"]
+      }
+    }
+  },
+  "build_sources": {
+    "nlohmann_json": ["3.11.3", "0d8ef5af7f9794e3263480193c491549b2ba6cc74bb018906202ada498a79406"],
+    "googletest": ["1.14.0", "8ad598c73ad796e0d8280b082cebd82a630d73e73cd3c70057938a6501bba5d7"]
+  },
+  "advisory_schema_major": 6
+}

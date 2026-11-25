@@ -1,0 +1,21 @@
+[0/1] Re-running CMake...
+-- Configuring done (4.1s)
+-- Generating done (0.1s)
+-- Build files have been written to: /mnt/d/Qulyis/build/ci
+[1/17] Building CXX object CMakeFiles/waymark_core.dir/src/version.cpp.o
+[2/17] Building CXX object CMakeFiles/waymark_runtime.dir/src/platform.cpp.o
+[3/17] Building CXX object CMakeFiles/waymark_core.dir/src/config.cpp.o
+[4/17] Building CXX object CMakeFiles/waymark_runtime.dir/src/integrity.cpp.o
+[5/17] Linking CXX static library libwaymark_core.a
+[6/17] Building CXX object CMakeFiles/fim_bench.dir/bench/fim.cpp.o
+[7/17] Building CXX object CMakeFiles/waymark.dir/src/main.cpp.o
+[8/17] Building CXX object CMakeFiles/waymark_runtime.dir/src/state.cpp.o
+[9/17] Building CXX object CMakeFiles/unit_tests.dir/tests/unit.cpp.o
+[10/17] Building CXX object CMakeFiles/waymark_runtime.dir/src/inventory.cpp.o
+[11/17] Building CXX object CMakeFiles/platform_acceptance.dir/tests/platform_acceptance.cpp.o
+[12/17] Linking CXX static library libwaymark_runtime.a
+[13/17] Building CXX object CMakeFiles/platform_acceptance.dir/src/integrity.cpp.o
+[14/17] Linking CXX executable fim_bench
+[15/17] Linking CXX executable unit_tests
+[16/17] Linking CXX executable waymark
+[17/17] Linking CXX executable platform_acceptance

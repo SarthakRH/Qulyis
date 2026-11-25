@@ -1,0 +1,40 @@
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[New Thread 0x7ffff678f6c0 (LWP 971)]
+[New Thread 0x7ffff5f8e6c0 (LWP 973)]
+{"component":"service","config_generation":1,"event":"watch_started","level":"info","timestamp":"2026-11-25T00:01:58Z"}
+[New Thread 0x7ffff57856c0 (LWP 975)]
+[Thread 0x7ffff57856c0 (LWP 975) exited]
+[New Thread 0x7ffff57856c0 (LWP 976)]
+
+Thread 5 "waymark" received signal SIGPIPE, Broken pipe.
+[Switching to Thread 0x7ffff57856c0 (LWP 976)]
+0x00007ffff711c83d in __GI___libc_write (nbytes=2890, buf=0x7ffff0013dc0, fd=1) at ../sysdeps/unix/sysv/linux/write.c:26
+warning: 26	../sysdeps/unix/sysv/linux/write.c: No such file or directory
+#0  0x00007ffff711c83d in __GI___libc_write (nbytes=2890, buf=0x7ffff0013dc0, fd=1) at ../sysdeps/unix/sysv/linux/write.c:26
+#1  __GI___libc_write (fd=1, buf=0x7ffff0013dc0, nbytes=2890) at ../sysdeps/unix/sysv/linux/write.c:24
+#2  0x00007ffff7093a35 in _IO_new_file_write (f=0x7ffff72055c0 <_IO_2_1_stdout_>, data=0x7ffff0013dc0, n=2890) at ./libio/fileops.c:1183
+#3  0x00007ffff7092631 in new_do_write (to_do=2890, data=0x7ffff0013dc0 "{\"baseline\":{\"findings\":[],\"status\":\"not_enrolled\"},\"complete\":true,\"config_generation\":1,\"counters\":{\"bytes_hashed\":0,\"cache_evictions\":0,\"cache_hits\":1,\"cache_misses\":0,\"deduplicated_paths\":0,\"entri"..., fp=0x7ffff72055c0 <_IO_2_1_stdout_>) at ./libio/libioP.h:1030
+#4  _IO_new_do_write (fp=0x7ffff72055c0 <_IO_2_1_stdout_>, data=0x7ffff0013dc0 "{\"baseline\":{\"findings\":[],\"status\":\"not_enrolled\"},\"complete\":true,\"config_generation\":1,\"counters\":{\"bytes_hashed\":0,\"cache_evictions\":0,\"cache_hits\":1,\"cache_misses\":0,\"deduplicated_paths\":0,\"entri"..., to_do=2890) at ./libio/fileops.c:428
+#5  0x00007ffff7093180 in _IO_new_file_sync (fp=0x7ffff72055c0 <_IO_2_1_stdout_>) at ./libio/fileops.c:801
+#6  0x00007ffff7085917 in __GI__IO_fflush (fp=0x7ffff72055c0 <_IO_2_1_stdout_>) at ./libio/libioP.h:1030
+#7  0x00007ffff7555f5b in std::basic_ostream<char, std::char_traits<char> >::flush() () from /lib/x86_64-linux-gnu/libstdc++.so.6
+#8  0x0000555555574003 in std::flush<char, std::char_traits<char> > (__os=...) at /usr/include/c++/13/ostream:757
+#9  std::endl<char, std::char_traits<char> > (__os=...) at /usr/include/c++/13/ostream:736
+#10 std::basic_ostream<char, std::char_traits<char> >::operator<< (__pf=<optimized out>, this=0x555555600080 <std::cout@GLIBCXX_3.4>) at /usr/include/c++/13/ostream:115
+#11 (anonymous namespace)::emit (report=...) at ./src/main.cpp:113
+#12 0x00005555555776aa in (anonymous namespace)::scan (state=..., config=..., integrity=..., generation=<optimized out>, stop=...) at ./src/main.cpp:145
+#13 0x000055555557811b in operator() (__closure=<optimized out>) at ./src/main.cpp:273
+#14 std::__invoke_impl<void, (anonymous namespace)::serve(const std::filesystem::__cxx11::path&, waymark::Config)::<lambda()> > (__f=...) at /usr/include/c++/13/bits/invoke.h:61
+#15 std::__invoke<(anonymous namespace)::serve(const std::filesystem::__cxx11::path&, waymark::Config)::<lambda()> > (__fn=...) at /usr/include/c++/13/bits/invoke.h:96
+#16 std::thread::_Invoker<std::tuple<(anonymous namespace)::serve(const std::filesystem::__cxx11::path&, waymark::Config)::<lambda()> > >::_M_invoke<0> (this=<optimized out>) at /usr/include/c++/13/bits/std_thread.h:292
+#17 std::thread::_Invoker<std::tuple<(anonymous namespace)::serve(const std::filesystem::__cxx11::path&, waymark::Config)::<lambda()> > >::operator() (this=<optimized out>) at /usr/include/c++/13/bits/std_thread.h:299
+Saved corefile /tmp/tmp.lrfxew45Hf/waymark.core
+[Thread 0x7ffff57856c0 (LWP 976) exited]
+[Thread 0x7ffff678f6c0 (LWP 971) exited]
+[Thread 0x7ffff6792980 (LWP 968) exited]
+[Thread 0x7ffff5f8e6c0 (LWP 973) exited]
+[New process 968]
+
+Program terminated with signal SIGPIPE, Broken pipe.
+The program no longer exists.

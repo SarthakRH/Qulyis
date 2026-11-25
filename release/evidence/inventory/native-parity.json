@@ -1,0 +1,49 @@
+{
+  "started_at": "2026-11-25T00:10:57.487420+00:00",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "feed": {
+    "archive_sha256": "fdf0cdec0b112f6769c3fd38cd5f992a3bb6162a4ab2fe30d639d14ae41ea8a9",
+    "built": "2026-11-24T06:22:05Z",
+    "db_schema": "v6.1.10",
+    "generation": "gen-RyUVdu"
+  },
+  "setup": {
+    "status": "activated"
+  },
+  "cases": [
+    {
+      "case": "deb-vulnerable",
+      "matched": 56,
+      "expected_matches": [
+        [
+          "libssl3",
+          "3.0.11-1~deb12u2",
+          "CVE-2024-0727",
+          "Medium"
+        ]
+      ]
+    },
+    {
+      "case": "deb-fixed",
+      "matched": 52,
+      "expected_matches": []
+    },
+    {
+      "case": "rpm-vulnerable",
+      "matched": 50,
+      "expected_matches": [
+        [
+          "curl",
+          "0:7.76.1-23.el9_2.1",
+          "CVE-2023-38545",
+          "High"
+        ]
+      ]
+    },
+    {
+      "case": "rpm-fixed",
+      "matched": 42,
+      "expected_matches": []
+    }
+  ]
+}

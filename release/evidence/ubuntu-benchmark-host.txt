@@ -1,0 +1,4 @@
+CPU(s):                                  16
+Model name:                              AMD Ryzen 7 5800H with Radeon Graphics
+ext4
+c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0

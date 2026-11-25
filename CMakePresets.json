@@ -1,0 +1,33 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {"BUILD_TESTING": "ON"}
+    },
+    {"name": "ci", "inherits": "base", "cacheVariables": {"CMAKE_BUILD_TYPE": "RelWithDebInfo"}},
+    {"name": "debug", "inherits": "base", "cacheVariables": {"CMAKE_BUILD_TYPE": "Debug"}},
+    {"name": "release", "inherits": "base", "cacheVariables": {"CMAKE_BUILD_TYPE": "Release"}},
+    {"name": "asan-ubsan", "inherits": "debug", "cacheVariables": {"WAYMARK_SANITIZER": "address,undefined"}},
+    {"name": "tsan", "inherits": "debug", "cacheVariables": {"WAYMARK_SANITIZER": "thread"}},
+    {"name": "fuzz", "inherits": "debug", "cacheVariables": {"WAYMARK_FUZZ": "ON", "BUILD_TESTING": "OFF"}}
+  ],
+  "buildPresets": [
+    {"name": "ci", "configurePreset": "ci"},
+    {"name": "debug", "configurePreset": "debug"},
+    {"name": "release", "configurePreset": "release"},
+    {"name": "asan-ubsan", "configurePreset": "asan-ubsan"},
+    {"name": "tsan", "configurePreset": "tsan"},
+    {"name": "fuzz", "configurePreset": "fuzz"}
+  ],
+  "testPresets": [
+    {"name": "ci", "configurePreset": "ci"},
+    {"name": "debug", "configurePreset": "debug"},
+    {"name": "release", "configurePreset": "release"},
+    {"name": "asan-ubsan", "configurePreset": "asan-ubsan"},
+    {"name": "tsan", "configurePreset": "tsan"}
+  ]
+}

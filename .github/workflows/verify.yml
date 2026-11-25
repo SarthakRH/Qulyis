@@ -1,0 +1,143 @@
+name: Waymark verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '33 4 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  native:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, macos-15]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Ubuntu prerequisites
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ninja-build libssl-dev libsqlite3-dev libcurl4-openssl-dev libgtest-dev nlohmann-json3-dev
+      - name: Install macOS prerequisites
+        if: runner.os == 'macOS'
+        run: |
+          brew install ninja openssl@3
+          echo "OPENSSL_ROOT_DIR=$(brew --prefix openssl@3)" >> "$GITHUB_ENV"
+          echo "MACOSX_DEPLOYMENT_TARGET=15.0" >> "$GITHUB_ENV"
+          echo "CXX=$(xcrun -f clang++)" >> "$GITHUB_ENV"
+      - name: Configure and verify native targets
+        run: |
+          mkdir -p artifacts
+          { git rev-parse HEAD; uname -a; cmake --version; c++ --version; } | tee artifacts/environment.txt
+          cmake --preset ci
+          cmake --build --preset ci --parallel 2
+          set -o pipefail
+          ctest --preset ci -V --no-tests=error --output-junit "$PWD/artifacts/ctest.xml" | tee artifacts/ctest.log
+      - name: Verify native pinned inventory provider
+        run: |
+          python3 scripts/fetch.py tools "$RUNNER_TEMP/waymark-upstream"
+          python3 tests/live_inventory.py build/ci/waymark "$RUNNER_TEMP/waymark-upstream" artifacts/native-inventory.json
+      - name: Package checks and smoke test
+        run: |
+          epoch=$(git log -1 --format=%ct)
+          for pass in first second; do
+            source="$RUNNER_TEMP/source-$pass"
+            mkdir -p "$source"
+            git archive HEAD | tar -x -C "$source"
+            (
+              cd "$source"
+              cmake --preset release
+              cmake --build --preset release --parallel 2
+              ctest --preset release --output-on-failure --no-tests=error
+              cmake --install build/release --prefix "$RUNNER_TEMP/stage-$pass"
+            )
+            python3 scripts/package.py "$RUNNER_TEMP/stage-$pass" "$RUNNER_TEMP/$pass.tar.gz" --epoch "$epoch"
+          done
+          cmp "$RUNNER_TEMP/first.tar.gz" "$RUNNER_TEMP/second.tar.gz"
+          target="waymark-0.1.0-$(uname -s | tr A-Z a-z)-$(uname -m).tar.gz"
+          python3 scripts/package.py "$RUNNER_TEMP/stage-first" "artifacts/$target" --epoch "$epoch"
+          mkdir "$RUNNER_TEMP/smoke"
+          tar -xzf "artifacts/$target" -C "$RUNNER_TEMP/smoke"
+          env -i PATH=/usr/bin:/bin HOME="$RUNNER_TEMP/smoke"             "$RUNNER_TEMP/smoke/bin/waymark" --version | grep -Fx 'Waymark 0.1.0'
+          python3 tests/integration.py "$RUNNER_TEMP/smoke/bin/waymark"
+          if [ "$RUNNER_OS" = macOS ]; then
+            plutil -lint packaging/io.waymark.agent.plist
+          else
+            sudo install -m 755 "$RUNNER_TEMP/smoke/bin/waymark" /usr/local/bin/waymark
+            systemd-analyze verify packaging/waymark.service
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-${{ matrix.os }}
+          path: artifacts/
+          if-no-files-found: error
+
+  tooling:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y clang-18 clang-format-18 clang-tidy-18 ninja-build libssl-dev libsqlite3-dev libcurl4-openssl-dev nlohmann-json3-dev libgtest-dev
+          clang-format-18 --dry-run --Werror include/waymark/*.hpp src/*.cpp src/*.hpp tests/*.cpp bench/*.cpp
+          CXX=clang++-18 cmake --preset ci
+          clang-tidy-18 -p build/ci src/*.cpp
+          python3 -m compileall -q scripts tests bench
+
+  sanitizer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        preset: [asan-ubsan, tsan]
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y clang-18 libclang-rt-18-dev ninja-build libssl-dev libsqlite3-dev libcurl4-openssl-dev nlohmann-json3-dev libgtest-dev
+          CXX=clang++-18 cmake --preset "${{ matrix.preset }}"
+          cmake --build --preset "${{ matrix.preset }}" --parallel 2
+      - name: Run instrumented tests
+        env:
+          ASAN_OPTIONS: abort_on_error=1:detect_leaks=1
+          UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
+          TSAN_OPTIONS: halt_on_error=1
+        run: |
+          set -o pipefail
+          ctest --preset "${{ matrix.preset }}" -V --no-tests=error             --output-junit "$PWD/sanitizer.xml" | tee sanitizer.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.preset }}
+          path: sanitizer.*
+
+  fuzz:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y clang-18 libclang-rt-18-dev ninja-build libssl-dev libsqlite3-dev libcurl4-openssl-dev nlohmann-json3-dev
+          CXX=clang++-18 cmake --preset fuzz
+          cmake --build --preset fuzz --target fuzz_config fuzz_deb fuzz_rpm fuzz_semver --parallel 2
+      - run: |
+          mkdir -p artifacts
+          runs=10000
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then runs=500000; fi
+          bash scripts/fuzz-check.sh "$runs" artifacts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fuzz-evidence
+          path: artifacts/
+

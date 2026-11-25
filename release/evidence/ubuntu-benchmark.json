@@ -1,0 +1,509 @@
+{
+  "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "cores": 16,
+  "physical_memory_bytes": 14579269632,
+  "corpus": {
+    "4096": 384,
+    "65536": 96,
+    "1048576": 32
+  },
+  "repetitions": 7,
+  "measurements": [
+    {
+      "workers": 1,
+      "cache": "cold",
+      "trials": [
+        {
+          "counters": {
+            "bytes_hashed": 41418752,
+            "cache_evictions": 0,
+            "cache_hits": 0,
+            "cache_misses": 512,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 246
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.05372467
+        },
+        {
+          "counters": {
+            "bytes_hashed": 41418752,
+            "cache_evictions": 0,
+            "cache_hits": 0,
+            "cache_misses": 512,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 156
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.046010246
+        },
+        {
+          "counters": {
+            "bytes_hashed": 41418752,
+            "cache_evictions": 0,
+            "cache_hits": 0,
+            "cache_misses": 512,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 233
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.047057119
+        },
+        {
+          "counters": {
+            "bytes_hashed": 41418752,
+            "cache_evictions": 0,
+            "cache_hits": 0,
+            "cache_misses": 512,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 227
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.046687259
+        },
+        {
+          "counters": {
+            "bytes_hashed": 41418752,
+            "cache_evictions": 0,
+            "cache_hits": 0,
+            "cache_misses": 512,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 239
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.046433392
+        },
+        {
+          "counters": {
+            "bytes_hashed": 41418752,
+            "cache_evictions": 0,
+            "cache_hits": 0,
+            "cache_misses": 512,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 224
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.046385665
+        },
+        {
+          "counters": {
+            "bytes_hashed": 41418752,
+            "cache_evictions": 0,
+            "cache_hits": 0,
+            "cache_misses": 512,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 229
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.047539883
+        }
+      ],
+      "median_seconds": 0.046687259,
+      "median_files_per_second": 10966.589407187086,
+      "median_bytes_hashed": 41418752,
+      "median_hit_rate": 0.0,
+      "median_peak_rss_kib": 20704
+    },
+    {
+      "workers": 1,
+      "cache": "warm",
+      "trials": [
+        {
+          "counters": {
+            "bytes_hashed": 0,
+            "cache_evictions": 0,
+            "cache_hits": 512,
+            "cache_misses": 0,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 145
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.013571294
+        },
+        {
+          "counters": {
+            "bytes_hashed": 0,
+            "cache_evictions": 0,
+            "cache_hits": 512,
+            "cache_misses": 0,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 145
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.012343702
+        },
+        {
+          "counters": {
+            "bytes_hashed": 0,
+            "cache_evictions": 0,
+            "cache_hits": 512,
+            "cache_misses": 0,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 128
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.013078117
+        },
+        {
+          "counters": {
+            "bytes_hashed": 0,
+            "cache_evictions": 0,
+            "cache_hits": 512,
+            "cache_misses": 0,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 132
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.010978233
+        },
+        {
+          "counters": {
+            "bytes_hashed": 0,
+            "cache_evictions": 0,
+            "cache_hits": 512,
+            "cache_misses": 0,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 126
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.008745775
+        },
+        {
+          "counters": {
+            "bytes_hashed": 0,
+            "cache_evictions": 0,
+            "cache_hits": 512,
+            "cache_misses": 0,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 119
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.010716266
+        },
+        {
+          "counters": {
+            "bytes_hashed": 0,
+            "cache_evictions": 0,
+            "cache_hits": 512,
+            "cache_misses": 0,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 142
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.009367573
+        }
+      ],
+      "median_seconds": 0.010978233,
+      "median_files_per_second": 46637.74215759494,
+      "median_bytes_hashed": 0,
+      "median_hit_rate": 1.0,
+      "median_peak_rss_kib": 20704
+    },
+    {
+      "workers": 4,
+      "cache": "cold",
+      "trials": [
+        {
+          "counters": {
+            "bytes_hashed": 41418752,
+            "cache_evictions": 0,
+            "cache_hits": 0,
+            "cache_misses": 512,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 58
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.020616162
+        },
+        {
+          "counters": {
+            "bytes_hashed": 41418752,
+            "cache_evictions": 0,
+            "cache_hits": 0,
+            "cache_misses": 512,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 60
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.020480791
+        },
+        {
+          "counters": {
+            "bytes_hashed": 41418752,
+            "cache_evictions": 0,
+            "cache_hits": 0,
+            "cache_misses": 512,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 61
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.019520179
+        },
+        {
+          "counters": {
+            "bytes_hashed": 41418752,
+            "cache_evictions": 0,
+            "cache_hits": 0,
+            "cache_misses": 512,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 65
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.020240132
+        },
+        {
+          "counters": {
+            "bytes_hashed": 41418752,
+            "cache_evictions": 0,
+            "cache_hits": 0,
+            "cache_misses": 512,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 60
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.01996187
+        },
+        {
+          "counters": {
+            "bytes_hashed": 41418752,
+            "cache_evictions": 0,
+            "cache_hits": 0,
+            "cache_misses": 512,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 58
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.019144632
+        },
+        {
+          "counters": {
+            "bytes_hashed": 41418752,
+            "cache_evictions": 0,
+            "cache_hits": 0,
+            "cache_misses": 512,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 256,
+            "queue_producer_waits": 67
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.018587048
+        }
+      ],
+      "median_seconds": 0.01996187,
+      "median_files_per_second": 25648.89962713914,
+      "median_bytes_hashed": 41418752,
+      "median_hit_rate": 0.0,
+      "median_peak_rss_kib": 20704
+    },
+    {
+      "workers": 4,
+      "cache": "warm",
+      "trials": [
+        {
+          "counters": {
+            "bytes_hashed": 0,
+            "cache_evictions": 0,
+            "cache_hits": 512,
+            "cache_misses": 0,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 146,
+            "queue_producer_waits": 0
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.008253946
+        },
+        {
+          "counters": {
+            "bytes_hashed": 0,
+            "cache_evictions": 0,
+            "cache_hits": 512,
+            "cache_misses": 0,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 165,
+            "queue_producer_waits": 0
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.007754984
+        },
+        {
+          "counters": {
+            "bytes_hashed": 0,
+            "cache_evictions": 0,
+            "cache_hits": 512,
+            "cache_misses": 0,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 179,
+            "queue_producer_waits": 0
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.007722974
+        },
+        {
+          "counters": {
+            "bytes_hashed": 0,
+            "cache_evictions": 0,
+            "cache_hits": 512,
+            "cache_misses": 0,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 212,
+            "queue_producer_waits": 0
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.009420217
+        },
+        {
+          "counters": {
+            "bytes_hashed": 0,
+            "cache_evictions": 0,
+            "cache_hits": 512,
+            "cache_misses": 0,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 145,
+            "queue_producer_waits": 0
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.010430484
+        },
+        {
+          "counters": {
+            "bytes_hashed": 0,
+            "cache_evictions": 0,
+            "cache_hits": 512,
+            "cache_misses": 0,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 229,
+            "queue_producer_waits": 0
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.007933647
+        },
+        {
+          "counters": {
+            "bytes_hashed": 0,
+            "cache_evictions": 0,
+            "cache_hits": 512,
+            "cache_misses": 0,
+            "deduplicated_paths": 0,
+            "entries_seen": 515,
+            "full_rehash": false,
+            "queue_peak": 250,
+            "queue_producer_waits": 0
+          },
+          "files": 512,
+          "peak_rss_kib": 20704,
+          "seconds": 0.010826375
+        }
+      ],
+      "median_seconds": 0.008253946,
+      "median_files_per_second": 62030.93647571719,
+      "median_bytes_hashed": 0,
+      "median_hit_rate": 1.0,
+      "median_peak_rss_kib": 20704
+    }
+  ],
+  "os_page_cache": "Unflushed; corpus generated immediately before runs",
+  "rss_scope": "Standalone pipeline process; includes warm preparation if selected",
+  "profile_stderr": "==1590== Callgrind, a call-graph generating cache profiler\n==1590== Copyright (C) 2002-2017, and GNU GPL'd, by Josef Weidendorfer et al.\n==1590== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info\n==1590== Command: /mnt/d/Qulyis/build/ci/fim_bench /tmp/waymark-corpus-dbpwv68_ 4 cold\n==1590== \n==1590== For interactive control, run 'callgrind_control -h'.\n==1590== \n==1590== Events    : Ir\n==1590== Collected : 1184559546\n==1590== \n==1590== I   refs:      1,184,559,546\n"
+}

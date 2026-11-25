@@ -1,0 +1,104 @@
+UpdateCTestConfiguration  from :/mnt/d/Qulyis/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/mnt/d/Qulyis/build/ci/DartConfiguration.tcl
+Parse Config file:/mnt/d/Qulyis/build/ci/DartConfiguration.tcl
+Test project /mnt/d/Qulyis/build/ci
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: unit
+
+1: Test command: /mnt/d/Qulyis/build/ci/unit_tests
+1: Working Directory: /mnt/d/Qulyis/build/ci
+1: Test timeout computed to be: 30
+1: Running main() from ./googletest/src/gtest_main.cc
+1: [==========] Running 4 tests from 4 test suites.
+1: [----------] Global test environment set-up.
+1: [----------] 1 test from Config
+1: [ RUN      ] Config.RejectsInvalidCandidates
+1: [       OK ] Config.RejectsInvalidCandidates (2 ms)
+1: [----------] 1 test from Config (2 ms total)
+1: 
+1: [----------] 1 test from Version
+1: [ RUN      ] Version.OrdersEcosystemsIndependently
+1: [       OK ] Version.OrdersEcosystemsIndependently (0 ms)
+1: [----------] 1 test from Version (0 ms total)
+1: 
+1: [----------] 1 test from Digest
+1: [ RUN      ] Digest.KnownSha256
+1: [       OK ] Digest.KnownSha256 (2 ms)
+1: [----------] 1 test from Digest (2 ms total)
+1: 
+1: [----------] 1 test from Process
+1: [ RUN      ] Process.CapturesAndTimesOut
+1: [       OK ] Process.CapturesAndTimesOut (1053 ms)
+1: [----------] 1 test from Process (1053 ms total)
+1: 
+1: [----------] Global test environment tear-down
+1: [==========] 4 tests from 4 test suites ran. (1058 ms total)
+1: [  PASSED  ] 4 tests.
+1/4 Test #1: unit .............................   Passed    1.08 sec
+test 2
+    Start 2: integration
+
+2: Test command: /usr/bin/python3 "/mnt/d/Qulyis/tests/integration.py" "/mnt/d/Qulyis/build/ci/waymark"
+2: Working Directory: /mnt/d/Qulyis/build/ci
+2: Test timeout computed to be: 120
+2: T01 fixture: vulnerable and fixed DEB/RPM cases and SHA-256 asserted
+2: T02 native: rename, create, modify, delete in 0.112s
+2: T04 native pressure counters: {"bytes_hashed": 614417, "cache_evictions": 153, "cache_hits": 0, "cache_misses": 153, "deduplicated_paths": 0, "entries_seen": 155, "full_rehash": false, "queue_peak": 1, "queue_producer_waits": 93}
+2: T05 native: exclusive lock, bad and good SIGHUP, SIGTERM
+2: T03 native: symlink, FIFO, oversized file and false-delete suppression
+2: T07 fixture: approved baseline and incomplete comparison exercised
+2/4 Test #2: integration ......................   Passed    1.49 sec
+test 3
+    Start 3: platform_acceptance
+
+3: Test command: /mnt/d/Qulyis/build/ci/platform_acceptance
+3: Working Directory: /mnt/d/Qulyis/build/ci
+3: Test timeout computed to be: 90
+3: Running main() from ./googletest/src/gtest_main.cc
+3: [==========] Running 3 tests from 1 test suite.
+3: [----------] Global test environment set-up.
+3: [----------] 3 tests from PlatformAcceptance
+3: [ RUN      ] PlatformAcceptance.ResistsComponentReplacementWithSymlinkDuringTraversal
+3: [       OK ] PlatformAcceptance.ResistsComponentReplacementWithSymlinkDuringTraversal (7 ms)
+3: [ RUN      ] PlatformAcceptance.UnreadableSubtreeProducesIncompleteCoverage
+3: [       OK ] PlatformAcceptance.UnreadableSubtreeProducesIncompleteCoverage (2 ms)
+3: [ RUN      ] PlatformAcceptance.NativeInotifyQueueOverflowReconciles
+3: [       OK ] PlatformAcceptance.NativeInotifyQueueOverflowReconciles (487 ms)
+3: [----------] 3 tests from PlatformAcceptance (497 ms total)
+3: 
+3: [----------] Global test environment tear-down
+3: [==========] 3 tests from 1 test suite ran. (497 ms total)
+3: [  PASSED  ] 3 tests.
+3/4 Test #3: platform_acceptance ..............   Passed    0.52 sec
+test 4
+    Start 4: delivery
+
+4: Test command: /usr/bin/python3 "-B" "/mnt/d/Qulyis/tests/test_receiver.py" "--agent" "/mnt/d/Qulyis/build/ci/waymark"
+4: Working Directory: /mnt/d/Qulyis/build/ci
+4: Test timeout computed to be: 120
+4: test_restart_sequence_and_rotated_key (__main__.ProtocolTest.test_restart_sequence_and_rotated_key) ... ok
+4: test_tamper_and_malformed_envelope_rejected (__main__.ProtocolTest.test_tamper_and_malformed_envelope_rejected) ... ok
+4: test_tls_lost_ack_restart_replay (__main__.ProtocolTest.test_tls_lost_ack_restart_replay) ... ok
+4: test_baseline_tamper_stops_comparison_and_approval (__main__.SenderTest.test_baseline_tamper_stops_comparison_and_approval) ... ok
+4: test_outbox_survives_sender_and_receiver_restart (__main__.SenderTest.test_outbox_survives_sender_and_receiver_restart) ... ok
+4: 
+4: ----------------------------------------------------------------------
+4: Ran 5 tests in 11.143s
+4: 
+4: OK
+4/4 Test #4: delivery .........................   Passed   11.44 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Label Time Summary:
+integration    =  13.45 sec*proc (3 tests)
+native         =  13.45 sec*proc (3 tests)
+portable       =   1.08 sec*proc (1 test)
+
+Total Test time (real) =  14.62 sec

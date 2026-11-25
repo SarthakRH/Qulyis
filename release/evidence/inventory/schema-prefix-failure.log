@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/mnt/d/Qulyis/tests/inventory_acceptance.py", line 294, in <module>
+    main()
+  File "/mnt/d/Qulyis/tests/inventory_acceptance.py", line 288, in main
+    test_linux(args, path)
+  File "/mnt/d/Qulyis/tests/inventory_acceptance.py", line 203, in test_linux
+    setup = run([args.agent, "feed", "update", "--config", config_path, "--archive",
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/Qulyis/tests/inventory_acceptance.py", line 19, in run
+    raise AssertionError((command[1:], result.returncode, result.stderr[-2000:],
+AssertionError: (['feed', 'update', '--config', PosixPath('/tmp/waymark-inventory-6umn8e_u/config.json'), '--archive', PosixPath('/mnt/d/Qulyis/build/inventory-evidence/feed.tar.zst'), '--sha256', 'fdf0cdec0b112f6769c3fd38cd5f992a3bb6162a4ab2fe30d639d14ae41ea8a9'], 1, '{"component":"service","event":"command_failed","level":"error","reason":"unsupported_feed_schema","timestamp":"2026-11-25T00:05:16Z"}\n', '')

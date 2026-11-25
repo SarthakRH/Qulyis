@@ -1,0 +1,26 @@
+{
+  "coverage": {
+    "advisories": {
+      "reason": "scanner_not_configured",
+      "status": "degraded"
+    },
+    "os": {
+      "status": "complete"
+    },
+    "packages": {
+      "ecosystem": "deb",
+      "status": "complete"
+    },
+    "ports": {
+      "status": "complete"
+    }
+  },
+  "provenance": {
+    "collector": {
+      "collected_at_unix": 1795564809,
+      "source": "osquery",
+      "version": "5.24.1"
+    }
+  },
+  "package_count": 622
+}

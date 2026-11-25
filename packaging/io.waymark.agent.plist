@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>io.waymark.agent</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/local/bin/waymark</string><string>serve</string>
+    <string>--config</string><string>/etc/waymark/config.json</string>
+  </array>
+  <key>UserName</key><string>_waymark</string>
+  <key>GroupName</key><string>_waymark</string>
+  <key>WorkingDirectory</key><string>/var/db/waymark</string>
+  <key>StandardOutPath</key><string>/var/log/waymark/reports.jsonl</string>
+  <key>StandardErrorPath</key><string>/var/log/waymark/service.jsonl</string>
+  <key>KeepAlive</key><dict><key>SuccessfulExit</key><false/></dict>
+  <key>RunAtLoad</key><true/>
+  <key>ThrottleInterval</key><integer>5</integer>
+  <key>ExitTimeOut</key><integer>20</integer>
+  <key>Nice</key><integer>10</integer>
+  <key>Umask</key><integer>63</integer>
+  <key>SoftResourceLimits</key><dict><key>NumberOfFiles</key><integer>1024</integer><key>Core</key><integer>0</integer></dict>
+  <key>HardResourceLimits</key><dict><key>Core</key><integer>0</integer></dict>
+</dict>
+</plist>

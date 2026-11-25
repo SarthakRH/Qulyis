@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="4"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="TRON"
+	time="14"
+	timestamp="2026-11-25T00:02:52"
+	>
+	<testcase name="unit" classname="unit" time="1.08061" status="run">
+		<properties>
+			<property name="cmake_labels" value="portable"/>
+		</properties>
+		<system-out>Running main() from ./googletest/src/gtest_main.cc
+[==========] Running 4 tests from 4 test suites.
+[----------] Global test environment set-up.
+[----------] 1 test from Config
+[ RUN      ] Config.RejectsInvalidCandidates
+[       OK ] Config.RejectsInvalidCandidates (2 ms)
+[----------] 1 test from Config (2 ms total)
+
+[----------] 1 test from Version
+[ RUN      ] Version.OrdersEcosystemsIndependently
+[       OK ] Version.OrdersEcosystemsIndependently (0 ms)
+[----------] 1 test from Version (0 ms total)
+
+[----------] 1 test from Digest
+[ RUN      ] Digest.KnownSha256
+[       OK ] Digest.KnownSha256 (2 ms)
+[----------] 1 test from Digest (2 ms total)
+
+[----------] 1 test from Process
+[ RUN      ] Process.CapturesAndTimesOut
+[       OK ] Process.CapturesAndTimesOut (1053 ms)
+[----------] 1 test from Process (1053 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 4 test suites ran. (1058 ms total)
+[  PASSED  ] 4 tests.
+</system-out>
+	</testcase>
+	<testcase name="integration" classname="integration" time="1.4939" status="run">
+		<properties>
+			<property name="cmake_labels" value="integration;native"/>
+		</properties>
+		<system-out>T01 fixture: vulnerable and fixed DEB/RPM cases and SHA-256 asserted
+T02 native: rename, create, modify, delete in 0.112s
+T04 native pressure counters: {"bytes_hashed": 614417, "cache_evictions": 153, "cache_hits": 0, "cache_misses": 153, "deduplicated_paths": 0, "entries_seen": 155, "full_rehash": false, "queue_peak": 1, "queue_producer_waits": 93}
+T05 native: exclusive lock, bad and good SIGHUP, SIGTERM
+T03 native: symlink, FIFO, oversized file and false-delete suppression
+T07 fixture: approved baseline and incomplete comparison exercised
+</system-out>
+	</testcase>
+	<testcase name="platform_acceptance" classname="platform_acceptance" time="0.516457" status="run">
+		<properties>
+			<property name="cmake_labels" value="integration;native"/>
+		</properties>
+		<system-out>Running main() from ./googletest/src/gtest_main.cc
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from PlatformAcceptance
+[ RUN      ] PlatformAcceptance.ResistsComponentReplacementWithSymlinkDuringTraversal
+[       OK ] PlatformAcceptance.ResistsComponentReplacementWithSymlinkDuringTraversal (7 ms)
+[ RUN      ] PlatformAcceptance.UnreadableSubtreeProducesIncompleteCoverage
+[       OK ] PlatformAcceptance.UnreadableSubtreeProducesIncompleteCoverage (2 ms)
+[ RUN      ] PlatformAcceptance.NativeInotifyQueueOverflowReconciles
+[       OK ] PlatformAcceptance.NativeInotifyQueueOverflowReconciles (487 ms)
+[----------] 3 tests from PlatformAcceptance (497 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (497 ms total)
+[  PASSED  ] 3 tests.
+</system-out>
+	</testcase>
+	<testcase name="delivery" classname="delivery" time="11.4427" status="run">
+		<properties>
+			<property name="cmake_labels" value="integration;native"/>
+		</properties>
+		<system-out>test_restart_sequence_and_rotated_key (__main__.ProtocolTest.test_restart_sequence_and_rotated_key) ... ok
+test_tamper_and_malformed_envelope_rejected (__main__.ProtocolTest.test_tamper_and_malformed_envelope_rejected) ... ok
+test_tls_lost_ack_restart_replay (__main__.ProtocolTest.test_tls_lost_ack_restart_replay) ... ok
+test_baseline_tamper_stops_comparison_and_approval (__main__.SenderTest.test_baseline_tamper_stops_comparison_and_approval) ... ok
+test_outbox_survives_sender_and_receiver_restart (__main__.SenderTest.test_outbox_survives_sender_and_receiver_restart) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 11.143s
+
+OK
+</system-out>
+	</testcase>
+</testsuite>

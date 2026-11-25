@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "watch_roots": [{"id":"approved", "path":"/srv/waymark-monitor", "exclude":["cache"]}],
+  "state_dir": "/var/lib/waymark",
+  "baseline_key": "/etc/waymark/baseline.key",
+  "hashing": {"workers":2, "queue_capacity":256, "max_file_bytes":52428800},
+  "inventory": {"collector":"/usr/local/libexec/waymark/osqueryi", "scanner":"/usr/local/libexec/waymark/grype"},
+  "reporting": {"mode":"local"},
+  "schedule": {"interval_seconds":60, "shutdown_seconds":15}
+}

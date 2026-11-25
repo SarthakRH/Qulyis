@@ -1,0 +1,36 @@
+[Unit]
+Description=Waymark endpoint agent
+After=network-online.target
+
+[Service]
+Type=simple
+User=waymark
+Group=waymark
+ExecStart=/usr/local/bin/waymark serve --config /etc/waymark/config.json
+ExecReload=/bin/kill -HUP $MAINPID
+StateDirectory=waymark
+StateDirectoryMode=0700
+RuntimeDirectory=waymark
+RuntimeDirectoryMode=0700
+UMask=0077
+Restart=on-failure
+RestartSec=5s
+TimeoutStopSec=20s
+NoNewPrivileges=true
+CapabilityBoundingSet=
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=true
+RestrictSUIDSGID=true
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=6
+CPUQuota=50%
+MemoryHigh=192M
+MemoryMax=256M
+TasksMax=64
+LimitNOFILE=1024
+LimitCORE=0
+
+[Install]
+WantedBy=multi-user.target

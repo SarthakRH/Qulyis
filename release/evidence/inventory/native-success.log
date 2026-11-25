@@ -1,0 +1,4 @@
+[{"case": "deb-vulnerable", "matched": 56, "expected_matches": [["libssl3", "3.0.11-1~deb12u2", "CVE-2024-0727", "Medium"]]}, {"case": "deb-fixed", "matched": 52, "expected_matches": []}, {"case": "rpm-vulnerable", "matched": 50, "expected_matches": [["curl", "0:7.76.1-23.el9_2.1", "CVE-2023-38545", "High"]]}, {"case": "rpm-fixed", "matched": 42, "expected_matches": []}]
+T01 native DEB collector fixture, RPM metadata fixture and native scanner parity passed
+Native DEB/RPM package-manager version reference comparison passed
+T07 real archive rejection, prior fallback, local DB corruption, synthetic expiry and recovery passed

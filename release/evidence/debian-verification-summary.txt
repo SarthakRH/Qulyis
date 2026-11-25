@@ -1,0 +1,10 @@
+Debian 12 (WSL2, g++ 12.2, cmake 3.25.1), run as root on a copy of the untracked tree (no commits exist).
+ci preset ctest:            4/4 passed (unit incl. 3 new Process SIGPIPE tests, integration, platform_acceptance, delivery)
+SIGPIPE regression:         ChildGetsDefaultSigpipeWhenParentIgnoresIt fails with the sigaddset(SIGPIPE) line removed, passes with it
+feed + native inventory:    tests/inventory_acceptance.py exit 0 (T01 DEB/RPM findings + parity, T07 archive rejection/fallback/corruption/expiry/recovery)
+  snapshot: vulnerability-db_v6.1.10_2026-11-24T00:20:31Z_1795501325.tar.zst sha256 fdf0cdec0b112f6769c3fd38cd5f992a3bb6162a4ab2fe30d639d14ae41ea8a9
+  digest source: publisher latest.json only (not an independent channel)
+package: two independent release builds + package.py --epoch 1700000000 are byte-identical
+  sha256 6ae887fb92bc5397fa442a61d1c956e97d855bdd9e823756f35c2a577abe654c; smoke: waymark --version, integration.py against extracted binary passed
+asan-ubsan / tsan ctest:    4/4 each, ONLY with vm.mmap_rnd_bits=28 (default 32 crashes GCC 12 libasan/libtsan at startup; environment issue, restored to 32 afterwards)
+Not run: libFuzzer, systemd/T08, core-dump lab, benchmarks, macOS.

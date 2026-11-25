@@ -1,0 +1,913 @@
+{
+  "baseline": {
+    "findings": [],
+    "status": "key_unavailable"
+  },
+  "complete": true,
+  "config_generation": 1,
+  "counters": {
+    "bytes_hashed": 25,
+    "cache_evictions": 0,
+    "cache_hits": 0,
+    "cache_misses": 1,
+    "deduplicated_paths": 0,
+    "entries_seen": 1,
+    "full_rehash": false,
+    "queue_peak": 1,
+    "queue_producer_waits": 0
+  },
+  "coverage": {
+    "files": {
+      "fixture": {
+        "errors": {},
+        "files": 1,
+        "skipped_nonregular": 0,
+        "status": "complete"
+      }
+    },
+    "inventory": {
+      "advisories": {
+        "matched_candidates": 42,
+        "reported_count": 42,
+        "status": "complete",
+        "truncated": false
+      },
+      "os": {
+        "status": "complete"
+      },
+      "packages": {
+        "status": "complete"
+      },
+      "ports": {
+        "reason": "package_fixture_only",
+        "status": "not_configured"
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "sentinel.txt",
+      "root_id": "fixture",
+      "sha256": "aa21a4a9c27510c3eb9cf90d9cf7aa7aed4e364b7ecdcfa1fabed0f7cd5d5cbc"
+    }
+  ],
+  "findings": {
+    "advisories": [
+      {
+        "advisory_id": "CVE-2026-8286",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-8458",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-8927",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2026-9547",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "High"
+      },
+      {
+        "advisory_id": "CVE-2023-46218",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2024-2398",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2025-13034",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2025-14017",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2025-9086",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-11856",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-1965",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-19931",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-3783",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-3784",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-4873",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-5545",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-5773",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-6253",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-6429",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-7168",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-8924",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-8932",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-9080",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-92388",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-9545",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2026-9546",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Medium"
+      },
+      {
+        "advisory_id": "CVE-2024-11053",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2024-9681",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2025-14524",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2025-15079",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2025-15224",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2026-18924",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2026-6276",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2026-80230",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2026-82209",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2026-86409",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2026-86414",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2026-87864",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2026-92389",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2026-92390",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2026-92391",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      },
+      {
+        "advisory_id": "CVE-2026-94266",
+        "advisory_namespace": "redhat:distro:redhat:9",
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "package": {
+          "architecture": "x86_64",
+          "distro": "rhel",
+          "distro_release": "9",
+          "ecosystem": "rpm",
+          "epoch": 0,
+          "installed_version": "0:7.76.1-26.el9_3.2",
+          "name": "curl",
+          "release": "26.el9_3.2",
+          "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+          "version": "7.76.1"
+        },
+        "scanner_source": "grype",
+        "severity": "Low"
+      }
+    ],
+    "files": []
+  },
+  "finished_at": "2026-11-25T00:12:21Z",
+  "instance_id": "5bc897391b1edb35fd3088f7aea03c55",
+  "interrupted": false,
+  "inventory": {
+    "os": {
+      "id": "rhel",
+      "version_id": "9"
+    },
+    "packages": [
+      {
+        "architecture": "x86_64",
+        "distro": "rhel",
+        "distro_release": "9",
+        "ecosystem": "rpm",
+        "epoch": 0,
+        "installed_version": "0:7.76.1-26.el9_3.2",
+        "name": "curl",
+        "release": "26.el9_3.2",
+        "source": "curl-7.76.1-26.el9_3.2.src.rpm",
+        "version": "7.76.1"
+      }
+    ],
+    "ports": []
+  },
+  "provenance": {
+    "collector": {
+      "sha256": "e4c8c10814826a6c1df46e5924f49fdb394f13d7fe7781c65e14715a84fa94f9",
+      "source": "fixture"
+    },
+    "feed": {
+      "age_seconds": 64213,
+      "archive_sha256": "fdf0cdec0b112f6769c3fd38cd5f992a3bb6162a4ab2fe30d639d14ae41ea8a9",
+      "built": "2026-11-24T06:22:05Z",
+      "db_schema": "v6.1.10",
+      "generation": "gen-RyUVdu",
+      "selection": "current"
+    },
+    "scanner": {
+      "authoritative": true,
+      "sbom_schema": "16.1.13",
+      "source": "grype",
+      "version": "0.122.1"
+    }
+  },
+  "resources": {
+    "core_bytes_soft": 0,
+    "effective_uid": 1000,
+    "open_files_hard": 1048576,
+    "open_files_soft": 1024,
+    "peak_rss_bytes": 21901312,
+    "rss_bytes": 16457728
+  },
+  "scan_id": "508d3bad2975ede42f48335764c73c138d9c350447e5d8720490c2a7993bc85c",
+  "schema_version": 1,
+  "sequence": "4",
+  "started_at": "2026-11-25T00:12:17Z"
+}

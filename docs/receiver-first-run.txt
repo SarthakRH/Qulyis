@@ -1,0 +1,5 @@
+Windows 11, Python 3.12.10, first receiver run. Command python tests/test_receiver.py with Git's OpenSSL on PATH.
+test_restart_sequence_and_rotated_key ERROR sqlite3.OperationalError: unable to open database file
+test_tls_lost_ack_restart_replay ERROR OpenSSL exit 256 writing certificate
+Both cleanup attempts failed with PermissionError [WinError 5] against C:\Users\root\AppData\Local\Temp fixture paths.
+test_tamper_and_malformed_envelope_rejected PASS.

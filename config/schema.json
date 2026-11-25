@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Waymark configuration v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "watch_roots", "state_dir"],
+  "$defs": {
+    "path": {"type":"string","minLength":1,"maxLength":4096},
+    "identifier":{"type":"string","pattern":"^[A-Za-z0-9_.-]{1,64}$"}
+  },
+  "properties": {
+    "schema_version":{"const":1},
+    "watch_roots":{
+      "type":"array","minItems":1,"maxItems":64,
+      "items":{
+        "type":"object","additionalProperties":false,"required":["id","path"],
+        "properties":{
+          "id":{"$ref":"#/$defs/identifier"},
+          "path":{"$ref":"#/$defs/path"},
+          "exclude":{"type":"array","maxItems":128,"items":{"$ref":"#/$defs/path"}}
+        }
+      }
+    },
+    "state_dir":{"$ref":"#/$defs/path"},
+    "baseline_key":{"$ref":"#/$defs/path"},
+    "hashing":{
+      "type":"object","additionalProperties":false,
+      "properties":{
+        "workers":{"type":"integer","minimum":1,"maximum":16},
+        "queue_capacity":{"type":"integer","minimum":1,"maximum":4096},
+        "cache_capacity":{"type":"integer","minimum":0,"maximum":100000},
+        "max_entries":{"type":"integer","minimum":1,"maximum":100000},
+        "deadline_seconds":{"type":"integer","minimum":1,"maximum":120},
+        "full_rehash_every":{"type":"integer","minimum":1,"maximum":10000},
+        "max_file_bytes":{"type":"integer","minimum":1,"maximum":1073741824}
+      }
+    },
+    "inventory":{
+      "type":"object","additionalProperties":false,
+      "properties":{
+        "collector":{"$ref":"#/$defs/path"},"scanner":{"$ref":"#/$defs/path"},
+        "packages_fixture":{"$ref":"#/$defs/path"},"advisories_fixture":{"$ref":"#/$defs/path"},
+        "ecosystem":{"enum":["auto","deb","rpm","homebrew"]},
+        "timeout_seconds":{"type":"integer","minimum":1,"maximum":60},
+        "feed_max_age_hours":{"type":"integer","minimum":1,"maximum":720},
+        "max_findings":{"type":"integer","minimum":1,"maximum":4096}
+      }
+    },
+    "reporting":{
+      "type":"object","additionalProperties":false,
+      "properties":{
+        "mode":{"enum":["local","https"]},
+        "url":{"type":"string","pattern":"^https://"},
+        "agent_id":{"$ref":"#/$defs/identifier"},"key_id":{"$ref":"#/$defs/identifier"},
+        "key_file":{"$ref":"#/$defs/path"},"ca_file":{"$ref":"#/$defs/path"},
+        "timeout_seconds":{"type":"integer","minimum":1,"maximum":30},
+        "max_rows":{"type":"integer","minimum":1,"maximum":10000},
+        "max_bytes":{"type":"integer","minimum":1024,"maximum":67108864}
+      },
+      "allOf":[
+        {"if":{"required":["mode"],"properties":{"mode":{"const":"https"}}},
+         "then":{"required":["url","agent_id","key_id","key_file"]},
+         "else":{"maxProperties":1}}
+      ]
+    },
+    "schedule":{
+      "type":"object","additionalProperties":false,
+      "properties":{
+        "interval_seconds":{"type":"integer","minimum":1,"maximum":86400},
+        "debounce_seconds":{"type":"integer","minimum":0,"maximum":30},
+        "shutdown_seconds":{"type":"integer","minimum":1,"maximum":120}
+      }
+    }
+  }
+}
