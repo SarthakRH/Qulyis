@@ -70,8 +70,8 @@ struct IgnoreSigpipe {
 TEST(Process, EarlyExitingChildIsReapedWithoutError) {
     const IgnoreSigpipe ignore;  // The daemon ignores SIGPIPE; children must not depend on it.
     const std::atomic_bool stop = false;
-    const auto result = run_process("/bin/sh", {"-c", "exit 3"}, {"PATH=/usr/bin:/bin"}, Seconds(5),
-                                    1024, stop);
+    const auto result =
+        run_process("/bin/sh", {"-c", "exit 3"}, {"PATH=/usr/bin:/bin"}, Seconds(5), 1024, stop);
     EXPECT_TRUE(result.error.empty()) << result.error;
     EXPECT_EQ(result.exit_code, 3);
 }
@@ -92,7 +92,7 @@ TEST(Process, ChildGetsDefaultSigpipeWhenParentIgnoresIt) {
 TEST(Process, OutputLimitWithLiveWriterDoesNotKillParent) {
     const IgnoreSigpipe ignore;
     const std::atomic_bool stop = false;
-    const auto result = run_process("/bin/sh", {"-c", "yes"}, {"PATH=/usr/bin:/bin"}, Seconds(5),
-                                    4096, stop);
+    const auto result =
+        run_process("/bin/sh", {"-c", "yes"}, {"PATH=/usr/bin:/bin"}, Seconds(5), 4096, stop);
     EXPECT_EQ(result.error, "process_output_limit");
 }

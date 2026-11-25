@@ -113,7 +113,7 @@ void preflight(const Config& config) {
 }
 
 class ReportOutputError : public std::runtime_error {
-public:
+   public:
     ReportOutputError() : std::runtime_error("report output unavailable") {}
 };
 
@@ -416,4 +416,3 @@ int main(int argc, char** argv) {
         return 1;
     }
 }
-
