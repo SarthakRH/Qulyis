@@ -8,3 +8,12 @@ package: two independent release builds + package.py --epoch 1700000000 are byte
   sha256 6ae887fb92bc5397fa442a61d1c956e97d855bdd9e823756f35c2a577abe654c; smoke: waymark --version, integration.py against extracted binary passed
 asan-ubsan / tsan ctest:    4/4 each, ONLY with vm.mmap_rnd_bits=28 (default 32 crashes GCC 12 libasan/libtsan at startup; environment issue, restored to 32 afterwards)
 Not run: libFuzzer, systemd/T08, core-dump lab, benchmarks, macOS.
+
+--- Re-verification from `git archive HEAD` (commit 0dbc5ae), Debian 12 ---
+ci / asan-ubsan / tsan ctest:  4/4 each (sanitizers with vm.mmap_rnd_bits=28, restored to 32)
+inventory_acceptance.py:       exit 0 (T01 + T07, same snapshot digest as above)
+package (2 builds, epoch 1700000000): REPRODUCIBLE, sha256 98cb7ee678ff31a24294065e53d422d15a7abe3d7737b97b646e62b7a0222f63; smoke + integration.py pass
+clang-format 14 --Werror:      clean after formatting src/main.cpp and tests/unit.cpp (CI uses clang-format-18)
+clang-tidy 14 -p build/ci src/*.cpp: no warnings reported
+libFuzzer (clang 14, fuzz preset): config, deb, rpm, semver x 20000 runs, seed 16477, no crashes (needs vm.mmap_rnd_bits=28 on this WSL kernel)
+Still not run: systemd/T08, core-dump lab, benchmarks, macOS (needs GitHub Actions).
